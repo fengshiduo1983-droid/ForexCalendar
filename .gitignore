@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode user state and build products
+**/xcuserdata/
+DerivedData/
+build/
+
+# Local signing and provisioning files
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# App bundles and archives
+*.app/
+*.xcarchive/
+*.dSYM/
+
+# Local rollback copies
+backups/
